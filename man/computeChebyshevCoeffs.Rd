@@ -22,10 +22,10 @@ vector of Chebyshev coefficients
 Compute Chebyshev Coefficients
 }
 \seealso{
-Other graph smoothing: 
-\code{\link{heatFilter}()},
-\code{\link{smoothChebyshev}()},
-\code{\link{smoothSignalOnGraph}()}
+Other graph smoothing:
+\code{\link[=heatFilter]{heatFilter()}},
+\code{\link[=smoothChebyshev]{smoothChebyshev()}},
+\code{\link[=smoothSignalOnGraph]{smoothSignalOnGraph()}}
 }
 \concept{graph smoothing}
 \keyword{internal}

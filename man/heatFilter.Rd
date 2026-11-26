@@ -24,9 +24,9 @@ smoothed values for 'x'
 Graph filter with the heat kernel: \eqn{f(x) = exp(-\beta |x / \lambda_m - a|^b)}
 }
 \seealso{
-Other graph smoothing: 
-\code{\link{computeChebyshevCoeffs}()},
-\code{\link{smoothChebyshev}()},
-\code{\link{smoothSignalOnGraph}()}
+Other graph smoothing:
+\code{\link[=computeChebyshevCoeffs]{computeChebyshevCoeffs()}},
+\code{\link[=smoothChebyshev]{smoothChebyshev()}},
+\code{\link[=smoothSignalOnGraph]{smoothSignalOnGraph()}}
 }
 \concept{graph smoothing}

@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.8] - November 26 2026
+- Explicitly import tibble::rownames_to_column and utils::globalVariables for CRAN checks
+- Conditionally include <omp.h> in src/matrix_utils.cpp for r-devel-linux-x86_64-fedora-gcc on CRAN
+
 ## [1.0.7] - April 5 2026
 
 - The function 'jsDist()' fixed (by Peter) to accurately compute the Jensen–Shannon distance metric between matrix columns. 

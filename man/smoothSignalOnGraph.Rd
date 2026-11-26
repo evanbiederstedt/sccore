@@ -28,7 +28,7 @@ smoothSignalOnGraph(
 \item{m}{numeric Maximum order of Chebyshev coeff to compute (default=50)}
 
 \item{...}{
-  Arguments passed on to \code{\link[=smoothChebyshev]{smoothChebyshev}}
+  Arguments passed on to \code{\link{smoothChebyshev}}
   \describe{
     \item{\code{n.cores}}{numeric Number of cores for parallel run (default=1)}
     \item{\code{progress.chunks}}{numeric Number of chunks per core for estimating progress (default=5). Large values are not suggested, as it may bring overhead.}
@@ -39,9 +39,9 @@ smoothSignalOnGraph(
 Smooth Signal on Graph
 }
 \seealso{
-Other graph smoothing: 
-\code{\link{computeChebyshevCoeffs}()},
-\code{\link{heatFilter}()},
-\code{\link{smoothChebyshev}()}
+Other graph smoothing:
+\code{\link[=computeChebyshevCoeffs]{computeChebyshevCoeffs()}},
+\code{\link[=heatFilter]{heatFilter()}},
+\code{\link[=smoothChebyshev]{smoothChebyshev()}}
 }
 \concept{graph smoothing}

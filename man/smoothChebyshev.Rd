@@ -36,10 +36,10 @@ smoothed signal
 Smooth with Chebyshev Polynomials
 }
 \seealso{
-Other graph smoothing: 
-\code{\link{computeChebyshevCoeffs}()},
-\code{\link{heatFilter}()},
-\code{\link{smoothSignalOnGraph}()}
+Other graph smoothing:
+\code{\link[=computeChebyshevCoeffs]{computeChebyshevCoeffs()}},
+\code{\link[=heatFilter]{heatFilter()}},
+\code{\link[=smoothSignalOnGraph]{smoothSignalOnGraph()}}
 }
 \concept{graph smoothing}
 \keyword{internal}

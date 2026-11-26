@@ -1,5 +1,7 @@
 #' @import ggplot2 scales
 #' @importFrom dplyr bind_rows arrange filter select mutate
+#' @importFrom tibble rownames_to_column
+#' @importFrom utils globalVariables
 #' @importFrom graphics par
 #' @importFrom grDevices adjustcolor rainbow colorRampPalette
 #' @importFrom magrittr %>% %<>% %$%
